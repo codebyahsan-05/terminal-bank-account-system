@@ -1,0 +1,3 @@
+ACC1000|codebyahsan|140
+ACC1000|codebyahsan|50
+ACC1001|codebyahsan2|50
